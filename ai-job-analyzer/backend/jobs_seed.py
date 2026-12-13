@@ -1,0 +1,14 @@
+JOBS = [
+    {"title": "Frontend Developer", "company": "Addis Tech", "description": "Build responsive web interfaces with React, JavaScript and CSS. Work with REST APIs and Git.", "skills": ["react", "javascript", "html", "css", "git", "rest api"]},
+    {"title": "Backend Developer (Python)", "company": "Abay Software", "description": "Design APIs using FastAPI or Django, work with SQL databases, Docker and Linux.", "skills": ["python", "fastapi", "django", "sql", "docker", "linux", "rest api"]},
+    {"title": "Full Stack Developer", "company": "Nile Digital", "description": "Develop full stack apps with React, Node.js and Firebase. Deploy on cloud.", "skills": ["react", "node.js", "firebase", "javascript", "mongodb", "git"]},
+    {"title": "Data Analyst", "company": "Ethio Insights", "description": "Analyze data with Python, pandas, SQL and build dashboards in Power BI or Tableau.", "skills": ["python", "pandas", "sql", "power bi", "tableau", "excel", "data analysis"]},
+    {"title": "Machine Learning Engineer", "company": "Selam AI Lab", "description": "Train and deploy machine learning and NLP models with scikit-learn, TensorFlow or PyTorch.", "skills": ["python", "machine learning", "nlp", "tensorflow", "pytorch", "scikit-learn", "numpy"]},
+    {"title": "Mobile App Developer", "company": "Lalibela Apps", "description": "Create Android and iOS apps with Flutter or React Native, connect to Firebase.", "skills": ["flutter", "react native", "android", "firebase", "git"]},
+    {"title": "DevOps Engineer", "company": "Blue Nile Cloud", "description": "Manage CI/CD, Docker, Kubernetes and AWS infrastructure on Linux.", "skills": ["docker", "kubernetes", "aws", "linux", "ci/cd", "git"]},
+    {"title": "UI/UX Designer", "company": "Gonder Creative", "description": "Design user interfaces and prototypes in Figma, run user research.", "skills": ["figma", "ui/ux", "html", "css", "communication"]},
+    {"title": "Cybersecurity Analyst", "company": "SafeNet Ethiopia", "description": "Monitor networks, find vulnerabilities, secure Linux servers and cloud systems.", "skills": ["cybersecurity", "networking", "linux", "python", "aws"]},
+    {"title": "Digital Marketing Specialist", "company": "Habesha Media", "description": "Plan SEO and social media campaigns, analyze results with Excel and Google Analytics.", "skills": ["marketing", "seo", "excel", "communication", "data analysis"]},
+    {"title": "Project Manager (IT)", "company": "Tana Systems", "description": "Lead agile teams, run scrum meetings, manage project plans and stakeholders.", "skills": ["project management", "agile", "scrum", "leadership", "communication"]},
+    {"title": "Accountant", "company": "Dessie Finance", "description": "Prepare financial reports, manage accounting records with Excel and accounting software.", "skills": ["accounting", "excel", "communication", "teamwork"]},
+]

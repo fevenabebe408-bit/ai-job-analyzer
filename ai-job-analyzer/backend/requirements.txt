@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+firebase-admin
+scikit-learn
+numpy
+pdfplumber
+python-docx
+python-dotenv

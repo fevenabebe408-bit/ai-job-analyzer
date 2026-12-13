@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6fb; color: #1f2937; }
+.container { max-width: 820px; margin: 0 auto; padding: 24px 16px 60px; }
+h1 { margin-bottom: 0; }
+.sub { color: #6b7280; margin-top: 4px; }
+.card { background: #fff; border-radius: 12px; padding: 18px; margin-top: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.error { color: #b91c1c; font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.tag { background: #e5e7eb; padding: 3px 10px; border-radius: 999px; font-size: 13px; }
+.tag.ok { background: #d1fae5; color: #065f46; }
+.tag.miss { background: #fee2e2; color: #991b1b; }
+.job { border-top: 1px solid #e5e7eb; padding: 12px 0; }
+.job-head { display: flex; justify-content: space-between; align-items: center; }
+.match { font-size: 22px; font-weight: 700; color: #2563eb; }
+.muted { color: #6b7280; } .small { font-size: 13px; }
+.chat { height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 8px; background: #f9fafb; border-radius: 8px; }
+.bubble { max-width: 80%; padding: 8px 12px; border-radius: 12px; white-space: pre-wrap; }
+.bubble.bot { background: #e5e7eb; align-self: flex-start; }
+.bubble.me { background: #2563eb; color: #fff; align-self: flex-end; }
+.row { display: flex; gap: 8px; margin-top: 10px; }
+.row input { flex: 1; padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; }
+button { background: #2563eb; color: #fff; border: 0; padding: 10px 18px; border-radius: 8px; cursor: pointer; }
+button:disabled { opacity: .6; }
